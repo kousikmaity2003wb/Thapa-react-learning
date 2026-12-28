@@ -1,9 +1,14 @@
 // import Card from "./components/Card"
 // import Intervewquestion from "./components/Intervewquestion"
 // import  {Header}  from "./components/Header"
-import NetflixSeries from "./components/NetflixSeries"
-import seriseData from "./Api/seriseData.json"
-import Footer from "./components/Footer"
+// import NetflixSeries from "./components/NetflixSeries"
+// import seriseData from "./Api/seriseData.json"
+// import Footer from "./components/Footer"
+// import EventHandaling from "./components/EventHandaling"
+
+import EventProps from "./components/EventProps"
+
+// import EventPropagation from "./components/EventPropagation"
 
 const App = () => {
   return (
@@ -11,10 +16,12 @@ const App = () => {
       {/* <Card/> */}
       {/* <Header/> */}
       {/* <Intervewquestion/> */}
-      {seriseData.map((curElem) => (
+      {/* {seriseData.map((curElem) => (
         <NetflixSeries key={curElem.id} data={curElem} />))}
-        <Footer/>
-
+        <Footer/> */}
+      {/* <EventHandaling/> */}
+      {/* <EventPropagation/> */}
+      <EventProps />
     </>
 
   )
