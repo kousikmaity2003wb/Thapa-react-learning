@@ -6,7 +6,9 @@
 // import Footer from "./components/Footer"
 // import EventHandaling from "./components/EventHandaling"
 
-import EventProps from "./components/EventProps"
+// import EventProps from "./components/EventProps"
+import LifitingTheStateUp from "./components/LifitingTheStateUp"
+// import  Reacticon from "./components/Reacticon"
 
 // import EventPropagation from "./components/EventPropagation"
 
@@ -21,7 +23,9 @@ const App = () => {
         <Footer/> */}
       {/* <EventHandaling/> */}
       {/* <EventPropagation/> */}
-      <EventProps />
+      {/* <EventProps /> */}
+      {/* <Reacticon/> */}
+      <LifitingTheStateUp/>
     </>
 
   )
